@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What leaves your device? - AI Privacy Basics</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <h1 class="site-title">What leaves your device?</h1>
+    <p class="site-sub">AI Privacy Basics &bull; plain-English beginner manual</p>
+    <p class="credit">Education only &bull; Published by <strong>Asdale Dynamics, LLC</strong></p>
+  </div>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="what-leaves-your-device.html">What leaves your device?</a>
+  <a href="opt-out-of-training.html">Opt out of training</a>
+  <a href="local-only-ai.html">Local-only AI</a>
+  <a href="safety-checklist.html">Safety checklist</a>
+</nav>
+
+<main>
+  <h1>What leaves your device when you use AI?</h1>
+  <p>The first question to answer is simple: what actually leaves your device when you chat with an AI? This guide walks through the data that travels, the data that stays behind, and the difference between cloud AI and local AI.</p>
+
+  <h2>Cloud AI: your conversation goes somewhere else</h2>
+  <p>When you use a cloud AI tool &mdash; ChatGPT, Claude, Gemini, or Copilot &mdash; what you type is sent over the internet to the company's servers. Several pieces of information leave your device:</p>
+  <ul>
+    <li><strong>The text you type.</strong> Your prompts, questions, and anything you paste &mdash; names, addresses, work notes, client details &mdash; travel to the AI provider's servers.</li>
+    <li><strong>The AI's reply.</strong> The response comes back to you, but a copy is usually stored on the provider's side too.</li>
+    <li><strong>Your account information.</strong> If you are logged in, the provider links the conversation to your email address or account.</li>
+    <li><strong>Device and connection details.</strong> Your IP address, browser type, operating system, and approximate location may be logged.</li>
+    <li><strong>Metadata.</strong> When you sent the message, how long it was, and which features you used are typically recorded.</li>
+  </ul>
+  <p>This is not automatically dangerous. Most major AI providers are legitimate businesses with security teams and privacy policies. But "not dangerous by default" is not the same as "private." Once your words are on someone else's server, you are trusting that company's security, its employees, its future business decisions, and the laws of the countries where its servers sit.</p>
+
+  <h2>What providers may do with your data</h2>
+  <p>Common possibilities include:</p>
+  <ul>
+    <li>Storing your conversation history so you can revisit past chats.</li>
+    <li>Using your inputs to train or improve future AI models.</li>
+    <li>Having human reviewers read samples to improve quality or safety.</li>
+    <li>Sharing data with service providers such as cloud hosting or security vendors.</li>
+    <li>Retaining data after you delete your chat &mdash; deleting your view of a conversation often does not immediately erase backups or logs.</li>
+  </ul>
+  <p>The exact rules depend on the provider, your plan (free, paid, or enterprise), and your settings.</p>
+
+  <h2>Local AI: nothing leaves your device</h2>
+  <p>Local AI runs the model entirely on your own computer. When you chat with a local model:</p>
+  <ul>
+    <li>Your prompts never leave your device.</li>
+    <li>No account is required.</li>
+    <li>No internet connection is needed after the model is downloaded.</li>
+    <li>No company sees your conversations.</li>
+  </ul>
+  <p>The trade-offs: local models are usually smaller and less capable than the biggest cloud models, they need disk space and memory, and you manage updates.</p>
+
+  <div class="card">
+    <h2>A realistic example</h2>
+    <p>A freelance bookkeeper wants help categorizing client expenses.</p>
+    <p><strong>With cloud AI:</strong> she copies the expense list &mdash; including client names and dollar amounts &mdash; into a web chatbot. That list now lives on the AI provider's servers.</p>
+    <p><strong>With local AI:</strong> she runs a model on her own laptop. She pastes the list, gets the same kind of help, and the list never leaves her computer.</p>
+  </div>
+
+  <h2>How to think about it</h2>
+  <ul>
+    <li><strong>Use cloud AI for</strong> public information, brainstorming, general writing &mdash; anything you would feel comfortable writing in an email.</li>
+    <li><strong>Use local AI for</strong> personal notes, client details, health information, financial records &mdash; anything you would not want stored on someone else's server.</li>
+    <li><strong>Check the settings</strong> before you paste anything sensitive.</li>
+  </ul>
+
+  <p><a href="opt-out-of-training.html">Next: How to opt out of AI training &rarr;</a></p>
+  <p style="font-size:0.85rem;color:#4b5563;">Read the full source guide: <a href="../docs/what-leaves-your-device.md">docs/what-leaves-your-device.md</a></p>
+  <p style="font-size:0.85rem;color:#4b5563;">Education only. Not medical, legal, or financial advice. Published by Asdale Dynamics, LLC.</p>
+</main>
+
+<footer>
+  MIT License. Copyright (c) 2026 Asdale Dynamics, LLC. See LICENSE for details.
+</footer>
+</body>
+</html>

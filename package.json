@@ -1,0 +1,13 @@
+{
+  "name": "ai-privacy-basics",
+  "version": "1.0.0",
+  "description": "Beginner manual for AI privacy: what data leaves your device, how to opt out of training, and local-only AI options. Education only, by Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

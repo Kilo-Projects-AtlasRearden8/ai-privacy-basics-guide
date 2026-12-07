@@ -1,0 +1,102 @@
+/* AI Privacy Basics - static site styles */
+:root {
+  --ink: #1f2937;
+  --muted: #4b5563;
+  --bg: #ffffff;
+  --soft: #f9fafb;
+  --line: #e5e7eb;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+a { color: var(--accent); text-decoration: underline; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+header {
+  background: var(--soft);
+  border-bottom: 1px var(--line);
+  padding: 1.5rem 1rem;
+}
+.header-inner { max-width: 720px; margin: 0 auto; }
+.site-title { margin: 0; font-size: 1.25rem; font-weight: 700; letter-spacing: -0.01em; }
+.site-sub { margin: 0.25rem 0 0; color: var(--muted); font-size: 0.9rem; }
+.credit {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  border-top: 1px var(--line);
+  padding-top: 0.5rem;
+}
+
+nav {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+nav a {
+  text-decoration: none;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  background: var(--bg);
+  padding: 0.25rem 0.6rem;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+}
+nav a:hover { background: var(--soft); border-color: var(--accent); color: var(--accent); }
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1rem 4rem;
+}
+
+h1 { font-size: 1.75rem; margin-top: 0; line-height: 1.25; }
+h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px var(--line); padding-bottom: 0.35rem; }
+h3 { font-size: 1.05rem; margin-top: 1.5rem; }
+p { margin: 1rem 0; }
+ul, ol { margin: 1rem 0 1rem 1.5rem; }
+li { margin: 0.4rem 0; }
+code { background: var(--soft); padding: 0.1rem 0.35rem; border-radius: 0.3rem; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; }
+pre { background: var(--soft); padding: 1rem; border-radius: 0.6rem; overflow: auto; }
+pre code { background: transparent; padding: 0; font-size: 0.9rem; }
+
+.card {
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  margin: 1rem 0;
+  background: var(--bg);
+}
+.card h3 { margin-top: 0; }
+
+footer {
+  border-top: 1px var(--line);
+  padding: 2rem 1rem 3rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.checklist { list-style: none; padding-left: 0; }
+.checklist li { margin: 0.5rem 0; padding-left: 1.6rem; text-indent: -1.6rem; }
+.checklist li::before { content: "[ ] "; }
+
+@media (max-width: 480px) {
+  header, nav, main { padding-left: 0.75rem; padding-right: 0.75rem; }
+}
