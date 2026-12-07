@@ -6,12 +6,16 @@ Education only. Not medical, legal, or financial advice.
 
 **Published by Asdale Dynamics, LLC** - beginner-friendly AI education, books, and guides. Dylan Asdale is a registered nurse turned AI author and founder of Asdale Dynamics, LLC (Indiana, formed October 2026). His book *The Massive AI Manual* and hub site dylanasdale.github.io explain AI "like a friend would": plain English, step by step, never condescending.
 
+## Who this is for
+
+Anyone who wants to use AI but is nervous about privacy - healthcare workers, authors, small-business owners, students, and anyone handling sensitive personal or client information. If you've been avoiding AI entirely, or pasting everything into a chatbot without thinking twice, this manual is for you.
+
 ## What's inside
 
 - `docs/what-leaves-your-device.md` - what data leaves your device when you use AI, and what stays private
-- `docs/opt-out-of-training.md` - step-by-step opt-out instructions for popular AI tools
-- `docs/local-only-ai.md` - local-only AI options that run entirely on your device
-- `docs/safety-checklist.md` - a printable AI safety checklist
+- `docs/opt-out-of-training.md` - step-by-step opt-out instructions for ChatGPT, Claude, Gemini, and Copilot
+- `docs/local-only-ai.md` - local-only AI options (Ollama, LM Studio, and more) that run entirely on your device
+- `docs/safety-checklist.md` - a printable AI safety checklist to keep by your computer
 - `site/` - a static HTML version of this manual you can open in any browser or host locally
 
 ## Usage

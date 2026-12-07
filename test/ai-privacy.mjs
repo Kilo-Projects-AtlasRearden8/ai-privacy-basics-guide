@@ -43,6 +43,14 @@ test('HTML internal links resolve to existing local files', () => {
   }
 });
 
+test('HTML pages contain no parent-directory links that break over HTTP', () => {
+  const htmlFiles = readdirSync(join(ROOT, 'site')).filter(f => f.endsWith('.html'));
+  for (const f of htmlFiles) {
+    const html = read(join('site', f));
+    assert.ok(!html.includes('href="../'), `${f} contains a parent-directory link that breaks over HTTP`);
+  }
+});
+
 test('docs total word count is 3000+', () => {
   const docs = readdirSync(join(ROOT, 'docs')).filter(f => f.endsWith('.md'));
   let total = 0;
